@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:fragment="main-layout(content)">
+<head>
+    <meta charset="UTF-8">
+    <title>Kisii University Bookstore</title>
+    <!-- Link to our custom CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+<body>
+
+<div class="container">
+    <!-- Navigation Header -->
+    <nav>
+        <a href="/static">Home (Book List)</a>
+        <a href="/add">Add New Book</a>
+    </nav>
+
+    <!-- The content from other pages will be injected here -->
+    <div th:replace="${content}"></div>
+
+    <!-- Footer -->
+    <div style="margin-top: 30px; text-align: center; font-size: 0.9em; color: #777;">
+        <p>&copy; 2026 Kisii University - Dept of Computing Sciences</p>
+    </div>
+</div>
+
+</body>
